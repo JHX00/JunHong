@@ -33,11 +33,6 @@ print("==============================================")
 print(message)
 print("==============================================")
 
-def print_item_types():
-    print("\nItem types:")
-    print("1. Digital Camera")
-    print("2. Laptop")
-
 def menu():
     choice = -1
     # valid choices are 0 to 4 (0 = Quit)
@@ -62,7 +57,9 @@ def go():
 
         if choice == 1:
             print_header("Add an item")
-            print_item_types()
+            print("\nItem types:")
+            print("1. Digital Camera")
+            print("2. Laptop")
             item_type = int(input("Enter option to select item type >"))
             if item_type == 1:
                 tag = input("Enter asset tag >")
@@ -94,7 +91,9 @@ def go():
             print("==============================================")
             print("Loan an item")
             print("==============================================")
-            print_item_types()
+            print("\nItem types:")
+            print("1. Digital Camera")
+            print("2. Laptop")
             item_type = int(input("Enter option to select item type >"))
             if item_type == 1:
                 for i in cameras:
@@ -126,7 +125,9 @@ def go():
             print("==============================================")
             print("Return an item")
             print("==============================================")
-            print_item_types()
+            print("\nItem types:")
+            print("1. Digital Camera")
+            print("2. Laptop")
             item_type = int(input("Enter option to select item type >"))
             if item_type == 1:
                 tag = input("Enter asset tag >")
