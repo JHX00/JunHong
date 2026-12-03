@@ -27,6 +27,17 @@ def count_available(items):
             count = count + 1
     return count
 
+def print_header(message):
+print("")
+print("==============================================")
+print(message)
+print("==============================================")
+
+def print_item_types():
+    print("\nItem types:")
+    print("1. Digital Camera")
+    print("2. Laptop")
+
 def menu():
     choice = -1
     # valid choices are 0 to 4 (0 = Quit)
@@ -50,13 +61,8 @@ def go():
     while choice != 0:
 
         if choice == 1:
-            print("")
-            print("==============================================")
-            print("Add an item")
-            print("==============================================")
-            print("\nItem types:")
-            print("1. Digital Camera")
-            print("2. Laptop")
+            print_header("Add an item")
+            print_item_types()
             item_type = int(input("Enter option to select item type >"))
             if item_type == 1:
                 tag = input("Enter asset tag >")
@@ -88,9 +94,7 @@ def go():
             print("==============================================")
             print("Loan an item")
             print("==============================================")
-            print("\nItem types:")
-            print("1. Digital Camera")
-            print("2. Laptop")
+            print_item_types()
             item_type = int(input("Enter option to select item type >"))
             if item_type == 1:
                 for i in cameras:
@@ -122,9 +126,7 @@ def go():
             print("==============================================")
             print("Return an item")
             print("==============================================")
-            print("\nItem types:")
-            print("1. Digital Camera")
-            print("2. Laptop")
+            print_item_types()
             item_type = int(input("Enter option to select item type >"))
             if item_type == 1:
                 tag = input("Enter asset tag >")
@@ -135,7 +137,7 @@ def go():
                         print("Camera", tag, "returned.")
             elif item_type == 2:
                 tag = input("Enter asset tag >")
-                for i in l:
+                for i in laptops:
                     if i[0] == tag:
                         i[2] = "Yes"
                         i[3] = ""
@@ -155,8 +157,6 @@ def go():
     print("Good bye.")
 
 
-def tag_unused():
-    return "___never___"
 
 
 go()
